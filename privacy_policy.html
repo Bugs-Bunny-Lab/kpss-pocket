@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KPSS Pocket - Gizlilik Politikası</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; line-height: 1.6; color: #222; }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  h2 { font-size: 19px; margin-top: 36px; border-bottom: 1px solid #eee; padding-bottom: 6px; }
+  .meta { color: #777; font-size: 14px; margin-bottom: 32px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+  th, td { text-align: left; padding: 8px 10px; border: 1px solid #e0e0e0; font-size: 14px; vertical-align: top; }
+  th { background: #f7f7fb; }
+  a { color: #5B4FE9; }
+  .contact { background: #f7f7fb; padding: 16px 20px; border-radius: 12px; margin-top: 16px; }
+</style>
+</head>
+<body>
+
+<h1>KPSS Pocket Gizlilik Politikası</h1>
+<p class="meta">Yürürlük tarihi: 19 Temmuz 2026 &nbsp;·&nbsp; Sahibi: Bug's Bunny Lab</p>
+
+<p>
+Bu Gizlilik Politikası, Bug's Bunny Lab ("biz", "bize") tarafından geliştirilen
+KPSS Pocket mobil uygulamasını ("Uygulama") kullandığınızda hangi kişisel
+verilerin toplandığını, nasıl kullanıldığını, kimlerle paylaşıldığını ve bu
+konudaki haklarınızı açıklar. Uygulamayı kullanarak bu politikayı kabul etmiş
+olursunuz.
+</p>
+
+<h2>1. Kim Olduğumuz</h2>
+<p>
+KPSS Pocket, Bug's Bunny Lab tarafından geliştirilen ve işletilen bir KPSS
+sınav hazırlık uygulamasıdır. Gizlilikle ilgili tüm sorularınız için bizimle
+<a href="mailto:bugsbunnylab@gmail.com">bugsbunnylab@gmail.com</a> adresinden
+iletişime geçebilirsiniz.
+</p>
+
+<h2>2. Topladığımız Veriler</h2>
+
+<h3>a) Hesap oluştururken veya giriş yaparken</h3>
+<table>
+  <tr><th>Giriş yöntemi</th><th>Bizimle paylaşılan veri</th></tr>
+  <tr><td>Google ile giriş</td><td>Ad, e-posta adresi, profil fotoğrafı (Google hesabınızdan)</td></tr>
+  <tr><td>Apple ile giriş</td><td>Ad, e-posta adresi (Apple'ın gizli e-posta yönlendirme özelliğini kullanabilirsiniz)</td></tr>
+  <tr><td>E-posta / şifre</td><td>E-posta adresi; şifreniz bizde düz metin olarak saklanmaz, Firebase Authentication tarafından güvenli şekilde hash'lenir</td></tr>
+  <tr><td>Hesap açmadan (anonim)</td><td>Cihazınıza özel, kişisel bilgi içermeyen rastgele bir kimlik. Uygulamanın çoğu özelliği hesap açmadan kullanılabilir.</td></tr>
+</table>
+
+<h3>b) Uygulama içi kullanım verileri</h3>
+<ul>
+  <li>Öğrendiğiniz/tekrar ettiğiniz bilgi kartları, doğru/yanlış cevap geçmişi, seri (streak), seviye ve XP puanınız</li>
+  <li>Haftalık liderlik tablosu puanınız ve kazandığınız rozetler</li>
+  <li>Premium üyelik durumu ve süresi</li>
+  <li>Uygulama içi görüntülediğiniz ekranlar/oyun performansı (örn. hangi derste zayıf olduğunuz) — bu veriler size özel çalışma önerileri sunmak için kullanılır</li>
+</ul>
+<p>
+Bu verilerin bir kısmı yalnızca cihazınızda saklanır (yerel depolama); bir
+kısmı ise hesabınızla ilişkilendirilip Google Firebase altyapısındaki
+sunucularımızda (Firestore veritabanı) saklanır ki ilerlemeniz cihaz
+değiştirdiğinizde de korunsun.
+</p>
+
+<h3>c) Yapay zeka özellikleri (AI Çalışma Koçu, AI Soru Üretici)</h3>
+<p>
+Bu özellikler yalnızca Premium üyelere açıktır. Bu özellikleri kullandığınızda,
+yazdığınız sorular/mesajlar ve (varsa) zayıf konu istatistikleriniz, yanıt
+üretmek amacıyla sunucularımız üzerinden Google Gemini API'sine iletilir.
+Gemini API'ye giden istekler Google'ın kendi gizlilik politikasına tabidir.
+API anahtarımız hiçbir zaman cihazınıza gönderilmez; tüm istekler bizim
+sunucumuz (Firebase Cloud Functions) üzerinden, kimliğiniz doğrulanmış olarak
+ve günlük kullanım sınırına tabi şekilde yapılır.
+</p>
+
+<h3>d) Reklamlar</h3>
+<p>
+Ücretsiz plandaki kullanıcılara Google AdMob aracılığıyla reklam gösterilir
+(ana ekranda sabit bir banner reklam ve isteğe bağlı, izlediğinizde ek
+içerik hakkı kazandıran ödüllü video reklamlar). AdMob, reklamları göstermek
+ve ölçmek için cihazınıza ait reklam kimliği (advertising ID) ve genel
+kullanım/cihaz bilgilerini işleyebilir; bu veriler Google'ın kendi gizlilik
+politikasına tabidir. <strong>Premium üyeler hiçbir reklam görmez.</strong>
+</p>
+
+<h3>e) Abonelik ve satın alma yönetimi (RevenueCat)</h3>
+<p>
+Premium abonelik satın alma işlemleriniz Google Play'in faturalandırma
+sistemi üzerinden gerçekleşir; bu satın almaları doğrulamak ve abonelik
+durumunuzu (aktif/süresi dolmuş, plan türü) yönetmek için RevenueCat
+hizmetini kullanırız. RevenueCat'e kullanıcı kimliğiniz (uygulamaya özel,
+anonim bir kimlik) ve satın alma/işlem geçmişiniz iletilir; ödeme kartı
+bilgileriniz hiçbir zaman bize veya RevenueCat'e ulaşmaz, tamamen Google
+Play tarafından işlenir.
+</p>
+
+<h3>f) Otomatik olarak toplanmayan veriler</h3>
+<p>
+Uygulama; konumunuzu, kamera/mikrofon erişimini, kişi listenizi veya
+fotoğraflarınızı <strong>kullanmaz ve toplamaz</strong>.
+</p>
+
+<h2>3. Verilerinizi Neden Topluyoruz</h2>
+<ul>
+  <li>Hesabınızı oluşturmak, giriş yapmanızı sağlamak ve ilerlemenizi cihazlar arasında senkronize etmek</li>
+  <li>Kaydırarak öğrenme, tekrar planı ve haftalık liderlik tablosu gibi temel özellikleri çalıştırmak</li>
+  <li>Premium üyelik durumunuzu ve günlük yapay zeka kullanım hakkınızı doğru şekilde uygulamak</li>
+  <li>Zayıf olduğunuz konuları tespit edip size kişiselleştirilmiş çalışma önerileri sunmak</li>
+  <li>Uygulamayı güvende tutmak (ör. sahte/otomatik istekleri, kota istismarını engellemek)</li>
+  <li>Ücretsiz plandaki kullanıcılara reklam göstererek uygulamanın gelir modelini sürdürmek</li>
+</ul>
+<p>Verilerinizi <strong>satmıyoruz</strong> ve pazarlama amacıyla üçüncü taraflarla paylaşmıyoruz.</p>
+
+<h2>4. Verilerinizi Kimlerle Paylaşıyoruz</h2>
+<table>
+  <tr><th>Taraf</th><th>Amaç</th></tr>
+  <tr><td>Google Firebase</td><td>Kimlik doğrulama, veritabanı (Firestore), sunucu tarafı işlevler (Cloud Functions) barındırma</td></tr>
+  <tr><td>Google Gemini API</td><td>Yalnızca AI özelliklerini kullandığınızda, o anki isteğinizi yanıtlamak için</td></tr>
+  <tr><td>Google Sign-In / Apple Sign-In</td><td>Seçtiğiniz yöntemle güvenli giriş yapmanızı sağlamak</td></tr>
+  <tr><td>Google AdMob</td><td>Ücretsiz plan kullanıcılarına reklam göstermek ve ölçmek (Premium üyelerde devre dışı)</td></tr>
+  <tr><td>RevenueCat</td><td>Google Play üzerinden yapılan Premium abonelik satın almalarını doğrulamak ve abonelik durumunuzu yönetmek</td></tr>
+</table>
+<p>
+Bu sağlayıcılar veriyi yalnızca bizim adımıza, belirtilen amaçla işler; kendi
+pazarlama amaçları için kullanmazlar. Yasal bir zorunluluk olmadıkça
+verilerinizi kolluk kuvvetleri veya başka üçüncü taraflarla paylaşmayız.
+</p>
+
+<h2>5. Verilerin Güvenliği</h2>
+<p>
+Hesabınıza ait hassas alanlar (Premium durumu, yapay zeka kullanım hakkı,
+haftalık puanınız) yalnızca sunucu tarafında doğrulanan, istemciden doğrudan
+değiştirilemeyecek şekilde korunmaktadır. Tüm veri iletimi şifrelenmiş bağlantı
+(HTTPS/TLS) üzerinden yapılır.
+</p>
+
+<h2>6. Verilerinizi Saklama Süresi</h2>
+<p>
+Verilerinizi, hesabınız aktif olduğu sürece saklarız. Hesabınızı silmek
+isterseniz <a href="mailto:bugsbunnylab@gmail.com">bugsbunnylab@gmail.com</a>
+adresinden bize ulaşın; talebiniz makul bir süre içinde işleme alınır ve
+hesabınıza ait kişisel veriler sistemlerimizden silinir.
+</p>
+
+<h2>7. Haklarınız (KVKK ve GDPR kapsamında)</h2>
+<p>Türkiye'de 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve ilgili mevzuat kapsamında şu haklara sahipsiniz:</p>
+<ul>
+  <li>Verilerinizin işlenip işlenmediğini öğrenme</li>
+  <li>İşlenen verileriniz hakkında bilgi talep etme</li>
+  <li>Verilerinizin düzeltilmesini veya silinmesini isteme</li>
+  <li>İşlenen verilerinizin bir kopyasını (taşınabilir formatta) talep etme</li>
+</ul>
+<p>Bu haklarınızı kullanmak için bizimle <a href="mailto:bugsbunnylab@gmail.com">bugsbunnylab@gmail.com</a> üzerinden iletişime geçebilirsiniz.</p>
+
+<h2>8. Çocukların Gizliliği</h2>
+<p>
+KPSS Pocket, kamu personeli seçme sınavına hazırlanan yetişkin ve genç
+yetişkin adaylara yöneliktir; 13 yaşın altındaki çocuklardan bilerek veri
+toplamayız. Böyle bir durumun farkına varırsak ilgili veriyi derhal sileriz.
+</p>
+
+<h2>9. Bu Politikadaki Değişiklikler</h2>
+<p>
+Bu politikayı zaman zaman güncelleyebiliriz. Önemli değişiklikler olduğunda
+uygulama içinde veya bu sayfada belirterek sizi bilgilendiririz. Yürürlük
+tarihi sayfanın en üstünde güncellenecektir.
+</p>
+
+<h2>10. Bize Ulaşın</h2>
+<div class="contact">
+  <strong>Bug's Bunny Lab</strong><br>
+  E-posta: <a href="mailto:bugsbunnylab@gmail.com">bugsbunnylab@gmail.com</a>
+</div>
+
+</body>
+</html>
